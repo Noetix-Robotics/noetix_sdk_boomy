@@ -154,7 +154,7 @@ while True:
     elif key_updown[Key2] == 1 and key_updown[Key6] == 1 and key_inuse[Key6] == 0:
         action = ControlCmd.DANCE0
         key_inuse[Key6] = 1
-        print("[DEBUG]: DANCE")
+        print("[DEBUG]: DANCE0")
 
     elif key_updown[Key2] == 1 and key_updown[Key7] == 1 and key_inuse[Key7] == 0:
         action = ControlCmd.DANCE1
